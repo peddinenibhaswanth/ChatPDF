@@ -1,0 +1,14 @@
+.env
+
+# Node
+**/node_modules/
+**/dist/
+**/.vite/
+**/.cache/
+
+# Logs
+**/*.log
+
+# OS
+.DS_Store
+Thumbs.db

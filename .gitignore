@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node / build outputs
+**/node_modules/
+**/dist/
+**/.vite/
+**/.cache/
+
+# Logs
+**/*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
